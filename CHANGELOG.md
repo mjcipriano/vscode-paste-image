@@ -1,5 +1,11 @@
 # Change Log
 
+## Unreleased
+
+- Add WSL-aware clipboard handling so internal builds can save images from the Windows clipboard in VS Code Remote - WSL workflows.
+- Add extension-host smoke tests and VSIX content verification to CI and release automation.
+- Lower the VS Code engine floor to `1.115.0` and refresh the packaging toolchain.
+
 ## 1.0.4 (January 23, 2018)
 
 - Fix: paste image get blank image issue (windows)
